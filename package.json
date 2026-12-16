@@ -67,7 +67,9 @@
       "react-native>@react-native-community/cli-platform-ios": "-",
       "react-native>@react-native/codegen": "-",
       "react-native>@react-native/community-cli-plugin": "-",
-      "react-native>jest-environment-node": "-"
+      "react-native>jest-environment-node": "-",
+      "semver@>=7.0.0 <7.8.6": "^7.8.6",
+      "semver@>=6.0.0 <6.3.2": "^6.3.2"
     },
     "auditConfig": {
       "ignoreGhsas": []
